@@ -1,0 +1,54 @@
+name: hw_uniqlo
+description: "A new Flutter project."
+
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+
+
+
+
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  
+  
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+
+flutter:
+  uses-material-design: true
+
+  static List samples = [
+  assets:
+    assets/uniqlo/1.jfif
+    assets/uniqlo/2.jfif
+    assets/uniqlo/3.webp
+    assets/uniqlo/4.jfif
+    assets/uniqlo/5.webp
+    assets/uniqlo/6.webp
+    assets/uniqlo/7.jpg
+    assets/uniqlo/8.jpg
+    assets/uniqlo/9.jpg
+    assets/uniqlo/10.jpg
+    assets/uniqlo/11.jpg
+    assets/uniqlo/12.jpg
+    assets/uniqlo/13.jpg
+    assets/uniqlo/14.jpg
+    assets/uniqlo/15.jfif
+  ];
